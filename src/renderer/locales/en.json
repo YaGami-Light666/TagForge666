@@ -1,0 +1,119 @@
+{
+    "app": {
+        "title": "TagForge",
+        "subtitle": "Automated Test-ID Management"
+    },
+    "home": {
+        "dragDropText": "Drag your Vue.js project folder here or click to browse",
+        "dropHint": "Supports Vue 2 & Vue 3 projects",
+        "dropHintRetry": "Please drag a valid Vue.js project folder",
+        "dropHintSwitch": "Drag another folder to switch project",
+        "scanning": "Scanning project...",
+        "dropActive": "Release to scan project"
+    },
+    "result": {
+        "frameworkDetected": "Framework Detected",
+        "fileCount": "File Count",
+        "namingStandard": "Naming Standard",
+        "filesFound": "{count} files found",
+        "kebabCase": "Kebab-case (Enforced)",
+        "success": "Project loaded successfully",
+        "error": "Failed to load project"
+    },
+    "config": {
+        "title": "Strategy Options",
+        "strategyLabel": "Select Strategy",
+        "smartFill": "Smart Fill (Missing Only)",
+        "smartFillHint": "Only generate IDs for elements that don't have one yet",
+        "overwriteAll": "Overwrite All (Refactor)",
+        "overwriteAllHint": "Regenerate all IDs, replacing any existing ones"
+    },
+    "dashboard": {
+        "title": "Scan Results",
+        "projectPath": "Project Path",
+        "summary": {
+            "totalFiles": "Total Files",
+            "filesWithIssues": "Files with Issues",
+            "totalMissing": "Missing IDs",
+            "elementsFound": "Elements Found",
+            "missing": "missing",
+            "overwrite": "overwrite",
+            "allClear": "All Clear!"
+        },
+        "fileCard": {
+            "issues": "{count} issues",
+            "noIssues": "No issues"
+        },
+        "table": {
+            "line": "Line",
+            "tag": "Tag",
+            "content": "Content",
+            "action": "Action",
+            "overwrites": "Overwrites",
+            "currentId": "Current",
+            "willBeReplaced": "This ID will be replaced with a new generated ID"
+        },
+        "empty": {
+            "title": "No Issues Found",
+            "description": "All interactive elements have data-testid attributes."
+        }
+    },
+    "console": {
+        "title": "Generation Console",
+        "logs": "Logs",
+        "changes": "Changes",
+        "preview": "Code Preview",
+        "previewEmpty": "Select a file to preview changes",
+        "processing": "Processing...",
+        "complete": "Complete",
+        "processed": "processed",
+        "apply": "Apply Changes",
+        "discard": "Discard",
+        "exit": "Exit"
+    },
+    "actions": {
+        "switchLang": "中文",
+        "scan": "Start Scan",
+        "cancel": "Cancel",
+        "reset": "Reset",
+        "confirm": "Confirm & Start",
+        "backToHome": "Back to Home",
+        "generateAll": "Generate All IDs",
+        "autoFix": "Auto Fix",
+        "update": "Update",
+        "expand": "Expand",
+        "collapse": "Collapse"
+    },
+    "report": {
+        "title": "Execution Report",
+        "subtitle": "Changes have been applied successfully",
+        "tabs": {
+            "generated": "Generated IDs",
+            "overwritten": "Overwritten IDs"
+        },
+        "table": {
+            "file": "File",
+            "line": "Line",
+            "tag": "Tag",
+            "oldId": "Old ID",
+            "newId": "New ID"
+        },
+        "empty": "No items in this category",
+        "export": {
+            "title": "Export Report",
+            "preview": "Preview",
+            "copy": "Copy",
+            "copied": "Copied to clipboard!",
+            "download": "Download Report",
+            "loading": "Loading preview...",
+            "success": "Report exported successfully!",
+            "failed": "Export failed"
+        }
+    },
+    "errors": {
+        "invalidPath": "Invalid Project",
+        "noPackageJson": "No package.json found",
+        "notVueProject": "Not a Vue.js project",
+        "scanFailed": "Scan failed"
+    }
+}

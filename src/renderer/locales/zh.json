@@ -1,0 +1,119 @@
+{
+    "app": {
+        "title": "TagForge",
+        "subtitle": "自动化测试标识管理"
+    },
+    "home": {
+        "dragDropText": "请将 Vue.js 项目文件夹拖拽至此，或点击选择",
+        "dropHint": "支持 Vue 2 和 Vue 3 项目",
+        "dropHintRetry": "请拖入有效的 Vue.js 项目文件夹",
+        "dropHintSwitch": "拖入其他文件夹可切换项目",
+        "scanning": "正在扫描项目...",
+        "dropActive": "释放以扫描项目"
+    },
+    "result": {
+        "frameworkDetected": "框架检测",
+        "fileCount": "文件数量",
+        "namingStandard": "命名规范",
+        "filesFound": "发现 {count} 个文件",
+        "kebabCase": "Kebab-case（强制）",
+        "success": "项目加载成功",
+        "error": "项目加载失败"
+    },
+    "config": {
+        "title": "策略选项",
+        "strategyLabel": "选择策略",
+        "smartFill": "智能填充（仅缺失）",
+        "smartFillHint": "仅为尚未拥有 ID 的元素生成标识",
+        "overwriteAll": "全量覆盖（重构）",
+        "overwriteAllHint": "重新生成所有 ID，覆盖现有标识"
+    },
+    "dashboard": {
+        "title": "扫描结果",
+        "projectPath": "项目路径",
+        "summary": {
+            "totalFiles": "文件总数",
+            "filesWithIssues": "问题文件",
+            "totalMissing": "缺失 ID",
+            "elementsFound": "目标元素",
+            "missing": "缺失",
+            "overwrite": "覆盖",
+            "allClear": "全部通过！"
+        },
+        "fileCard": {
+            "issues": "{count} 个问题",
+            "noIssues": "无问题"
+        },
+        "table": {
+            "line": "行号",
+            "tag": "标签",
+            "content": "内容",
+            "action": "操作",
+            "overwrites": "覆盖",
+            "currentId": "当前",
+            "willBeReplaced": "此 ID 将被替换为新生成的 ID"
+        },
+        "empty": {
+            "title": "未发现问题",
+            "description": "所有交互元素均已正确设置 data-testid 属性。"
+        }
+    },
+    "console": {
+        "title": "生成控制台",
+        "logs": "日志",
+        "changes": "变更列表",
+        "preview": "代码预览",
+        "previewEmpty": "选择文件以预览更改",
+        "processing": "处理中...",
+        "complete": "完成",
+        "processed": "已处理",
+        "apply": "应用更改",
+        "discard": "放弃",
+        "exit": "退出"
+    },
+    "actions": {
+        "switchLang": "EN",
+        "scan": "开始扫描",
+        "cancel": "取消",
+        "reset": "重置",
+        "confirm": "确认并开始",
+        "backToHome": "返回首页",
+        "generateAll": "一键生成 ID",
+        "autoFix": "自动修复",
+        "update": "更新",
+        "expand": "展开",
+        "collapse": "收起"
+    },
+    "report": {
+        "title": "执行报告",
+        "subtitle": "更改已成功应用",
+        "tabs": {
+            "generated": "生成的 ID",
+            "overwritten": "覆盖的 ID"
+        },
+        "table": {
+            "file": "文件",
+            "line": "行号",
+            "tag": "标签",
+            "oldId": "旧 ID",
+            "newId": "新 ID"
+        },
+        "empty": "此分类暂无数据",
+        "export": {
+            "title": "导出报告",
+            "preview": "预览",
+            "copy": "复制",
+            "copied": "已复制到剪贴板！",
+            "download": "下载报告",
+            "loading": "正在加载预览...",
+            "success": "报告导出成功！",
+            "failed": "导出失败"
+        }
+    },
+    "errors": {
+        "invalidPath": "无效项目",
+        "noPackageJson": "未找到 package.json",
+        "notVueProject": "不是 Vue.js 项目",
+        "scanFailed": "扫描失败"
+    }
+}
